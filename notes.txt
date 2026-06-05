@@ -1,0 +1,112 @@
+Microsoft Windows [Version 10.0.19045.6466]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\ROHIT>git --version
+git version 2.54.0.windows.1
+
+C:\Users\ROHIT>dir
+ Volume in drive C has no label.
+ Volume Serial Number is EA4C-F5DE
+
+ Directory of C:\Users\ROHIT
+
+04/25/2026  10:14 PM    <DIR>          .
+04/25/2026  10:14 PM    <DIR>          ..
+04/25/2026  10:14 PM    <DIR>          .android
+04/25/2026  01:16 PM    <DIR>          .cache
+04/25/2026  01:21 PM    <DIR>          .deepface
+04/25/2026  01:05 PM    <DIR>          .keras
+03/21/2026  01:29 PM    <DIR>          .vscode
+04/26/2026  05:25 PM    <DIR>          3D Objects
+03/19/2026  03:56 AM    <DIR>          Contacts
+04/18/2026  04:14 PM    <DIR>          Desktop
+06/04/2026  10:22 PM    <DIR>          Documents
+06/05/2026  07:05 AM    <DIR>          Downloads
+03/19/2026  03:56 AM    <DIR>          Favorites
+03/19/2026  03:56 AM    <DIR>          Links
+03/19/2026  03:56 AM    <DIR>          Music
+03/19/2026  04:01 AM    <DIR>          OneDrive
+04/25/2026  12:21 PM    <DIR>          Pictures
+03/19/2026  03:56 AM    <DIR>          Saved Games
+03/19/2026  03:58 AM    <DIR>          Searches
+03/29/2026  11:25 AM    <DIR>          Videos
+               0 File(s)              0 bytes
+              20 Dir(s)  15,663,599,616 bytes free
+
+C:\Users\ROHIT>cd /
+
+C:\>dir
+ Volume in drive C has no label.
+ Volume Serial Number is EA4C-F5DE
+
+ Directory of C:\
+
+03/19/2026  08:09 AM    <DIR>          inetpub
+12/07/2019  02:44 PM    <DIR>          PerfLogs
+06/05/2026  07:07 AM    <DIR>          Program Files
+03/19/2026  07:46 PM    <DIR>          Program Files (x86)
+03/18/2026  07:46 PM    <DIR>          Users
+06/01/2026  01:47 PM    <DIR>          Windows
+               0 File(s)              0 bytes
+               6 Dir(s)  15,663,091,712 bytes free
+
+C:\> d:
+
+D:\>dir
+ Volume in drive D has no label.
+ Volume Serial Number is 4027-1B77
+
+ Directory of D:\
+
+02/01/2025  05:08 PM    <DIR>          DELL AMD A6 3565
+05/24/2026  12:28 PM    <DIR>          home photo
+01/01/2026  03:31 PM    <DIR>          Marvel Movies
+01/01/2026  05:57 PM    <DIR>          music files
+04/24/2026  04:51 PM    <DIR>          New folder
+06/05/2026  07:08 AM    <DIR>          software
+02/23/2025  07:44 AM    <DIR>          Song
+               0 File(s)              0 bytes
+               7 Dir(s)  50,158,579,712 bytes free
+
+D:\>cd softare
+The system cannot find the path specified.
+
+D:\>cd software
+
+D:\software>mkdir "Sharda University"
+
+D:\software>cd sharda university
+
+D:\software\Sharda University>mkdir "Unit 1"
+
+D:\software\Sharda University>cd unit 1
+
+D:\software\Sharda University\Unit 1>mkdir "Sprint 1"
+
+D:\software\Sharda University\Unit 1>cd sprint 1
+
+D:\software\Sharda University\Unit 1\Sprint 1>mkdir "Day 1"
+
+D:\software\Sharda University\Unit 1\Sprint 1>cd Day 1
+
+D:\software\Sharda University\Unit 1\Sprint 1\Day 1>echo >>notes.txt
+
+D:\software\Sharda University\Unit 1\Sprint 1\Day 1>notes.text
+'notes.text' is not recognized as an internal or external command,
+operable program or batch file.
+
+D:\software\Sharda University\Unit 1\Sprint 1\Day 1>dir
+ Volume in drive D has no label.
+ Volume Serial Number is 4027-1B77
+
+ Directory of D:\software\Sharda University\Unit 1\Sprint 1\Day 1
+
+06/05/2026  07:15 AM    <DIR>          .
+06/05/2026  07:15 AM    <DIR>          ..
+06/05/2026  07:15 AM                13 notes.txt
+               1 File(s)             13 bytes
+               2 Dir(s)  50,158,579,712 bytes free
+
+D:\software\Sharda University\Unit 1\Sprint 1\Day 1>notes.txt
+
+D:\software\Sharda University\Unit 1\Sprint 1\Day 1>
